@@ -1,0 +1,14 @@
+{
+  "extends": "@monorepo/config/tsconfig/node.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "exclude": ["dist"],
+  "references": [
+    {
+      "path": "../../packages/utils"
+    }
+  ]
+}

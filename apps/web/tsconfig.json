@@ -1,0 +1,20 @@
+{
+  "extends": "@monorepo/config/tsconfig/app-react.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@components/*": ["../../packages/components/src/*"],
+      "@utils/*": ["../../packages/utils/src/*"]
+    }
+  },
+  "include": ["src", "vite.config.ts"],
+  "exclude": ["dist"],
+  "references": [
+    {
+      "path": "../../packages/components"
+    },
+    {
+      "path": "../../packages/utils"
+    }
+  ]
+}
