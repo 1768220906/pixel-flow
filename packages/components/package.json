@@ -1,7 +1,7 @@
 {
-  "name": "@monorepo/components",
+  "name": "@pixel-flow/components",
   "version": "1.0.0",
-  "description": "",
+  "description": "Pixel Flow 共享 React 组件",
   "main": "index.js",
   "scripts": {
     "build": "tsc -b",
@@ -18,7 +18,7 @@
     "react-dom": "^18.0.0 || ^19.0.0"
   },
   "devDependencies": {
-    "@monorepo/config": "workspace:*",
+    "@pixel-flow/config": "workspace:*",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "react": "^19.2.5",

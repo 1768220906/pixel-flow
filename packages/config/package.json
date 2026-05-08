@@ -1,5 +1,5 @@
 {
-  "name": "@monorepo/config",
+  "name": "@pixel-flow/config",
   "version": "1.0.0",
   "description": "共享工程化配置（eslint / tsconfig / prettier）",
   "type": "module",

@@ -1,7 +1,7 @@
 import { defineConfig } from "eslint/config";
-import baseConfig from "@monorepo/config/eslint/base";
-import reactConfig from "@monorepo/config/eslint/react";
-import nodeConfig from "@monorepo/config/eslint/node";
+import baseConfig from "@pixel-flow/config/eslint/base";
+import reactConfig from "@pixel-flow/config/eslint/react";
+import nodeConfig from "@pixel-flow/config/eslint/node";
 
 const ignores = [
   "**/node_modules/**",

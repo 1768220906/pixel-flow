@@ -6,5 +6,5 @@ const app = createApp();
 
 serve({ fetch: app.fetch, port: env.port }, info => {
   // Keep startup log concise for local dev and CI.
-  console.log(`[@monorepo/server] listening on http://localhost:${info.port}`);
+  console.log(`[@pixel-flow/server] listening on http://localhost:${info.port}`);
 });

@@ -1,7 +1,7 @@
 {
-  "name": "monorepo",
+  "name": "pixel-flow",
   "version": "1.0.0",
-  "description": "",
+  "description": "Pixel Flow 全栈 Monorepo（Web / Admin / Server）",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -34,7 +34,7 @@
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@cspell/dict-lorem-ipsum": "^4.0.5",
-    "@monorepo/config": "workspace:*",
+    "@pixel-flow/config": "workspace:*",
     "@types/node": "^24.10.1",
     "commitizen": "^4.3.1",
     "cspell": "^9.4.0",

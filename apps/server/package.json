@@ -1,7 +1,7 @@
 {
-  "name": "@monorepo/server",
+  "name": "@pixel-flow/server",
   "version": "1.0.0",
-  "description": "",
+  "description": "Pixel Flow · API 服务（Hono）",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
@@ -16,7 +16,7 @@
   "license": "ISC",
   "packageManager": "pnpm@10.23.0",
   "devDependencies": {
-    "@monorepo/config": "workspace:*",
+    "@pixel-flow/config": "workspace:*",
     "@types/node": "^24.10.1",
     "tsup": "^8.5.1",
     "tsx": "^4.21.0"

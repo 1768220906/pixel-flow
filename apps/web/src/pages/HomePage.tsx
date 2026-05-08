@@ -27,7 +27,7 @@ export const HomePage = () => {
       </Typography.Title>
       <Card title="Workspace 链路自检">
         <Typography.Paragraph>
-          <code>@monorepo/utils</code> 示例：<code>add(21, 21) = {sumDemo}</code>
+          <code>@pixel-flow/utils</code> 示例：<code>add(21, 21) = {sumDemo}</code>
         </Typography.Paragraph>
       </Card>
       <Card title="TanStack Query + axios 示例">

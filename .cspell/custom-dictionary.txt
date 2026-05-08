@@ -11,6 +11,7 @@ husky
 tseslint
 Antd
 monorepo
+pixel-flow
 vite
 zustand
 tanstack

@@ -15,7 +15,7 @@ export const createApp = (): Hono => {
   app.use("*", requestId);
   app.use("*", requestLogger);
 
-  app.get("/", c => ok(c, { message: "@monorepo/server is running" }));
+  app.get("/", c => ok(c, { message: "@pixel-flow/server is running" }));
 
   app.route("/api", apiRouter);
 

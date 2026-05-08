@@ -1,5 +1,5 @@
 {
-  "extends": "@monorepo/config/tsconfig/app-react.json",
+  "extends": "@pixel-flow/config/tsconfig/app-react.json",
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {

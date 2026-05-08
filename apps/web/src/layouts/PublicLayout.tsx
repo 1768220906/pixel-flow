@@ -8,7 +8,7 @@ export const PublicLayout = () => (
   <Layout>
     <Header className={styles.publicHeader}>
       <Link to="/" style={{ color: "#fff", fontWeight: 600 }}>
-        @monorepo/web
+        Pixel Flow · Web
       </Link>
       <nav className={styles.publicNav} aria-label="主导航">
         <Link to="/">首页</Link>

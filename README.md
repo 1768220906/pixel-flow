@@ -1,23 +1,23 @@
-# monorepo-starter
+# pixel-flow
 
-一个可直接复用的全栈 Monorepo 基座，目标是：
+全栈 Monorepo 业务仓库（Web / Admin / Server），workspace 包统一为 `@pixel-flow/*`。工程脚手架来自可复用的 Starter 基座，便于前后端协作与分层扩展。
 
-- 新项目开工时不再重复搭建工程基建；
-- 前端（Web/Admin）与后端（API）有统一开发体验；
-- 通过规范化分层，保证项目从 demo 到生产可平滑演进。
+**目标：**
+
+- 不重复搭建工程基建（ESLint / Prettier / cspell / Husky 等已就绪）；
+- 前端（Web/Admin）与后端（API）统一开发体验；
+- 通过规范化分层，保证从 demo 到生产可平滑演进。
 
 ---
 
 ## 1. 项目定位
 
-这是一个 **Template-style Starter Repo**（模板型仓库），用于快速孵化新项目。
-
 你可以把它理解为：
 
-- **工程基建模板**：ESLint / Prettier / cspell / commitlint / husky / lint-staged
-- **前端应用模板**：`apps/web` + `apps/admin`（Vite + React + Antd）
-- **后端应用模板**：`apps/server`（Hono + 企业级分层）
-- **共享能力模板**：`packages/components` + `packages/utils` + `packages/config`
+- **工程基建**：ESLint / Prettier / cspell / commitlint / husky / lint-staged
+- **前端应用**：`apps/web` + `apps/admin`（Vite + React + Antd）
+- **后端应用**：`apps/server`（Hono + 企业级分层）
+- **共享能力**：`packages/components` + `packages/utils` + `packages/config`
 
 ---
 
@@ -28,7 +28,7 @@
 - `pnpm workspace`（包管理与依赖链接）
 - `turborepo`（任务编排、缓存、并行执行）
 - TypeScript 5.9（严格模式）
-- shared config package：`@monorepo/config`
+- shared config package：`@pixel-flow/config`
 
 ### 2.2 前端层（Web/Admin）
 
@@ -55,7 +55,7 @@
 ## 3. 目录结构（当前）
 
 ```text
-monorepo/
+pixel-flow/
 ├─ apps/
 │  ├─ web/                     # C 端前台应用模板
 │  ├─ admin/                   # 中后台应用模板
@@ -139,7 +139,7 @@ src/
 
 ## 6. 共享包说明
 
-### 6.1 `@monorepo/config`
+### 6.1 `@pixel-flow/config`
 
 工程配置中台：
 
@@ -149,12 +149,12 @@ src/
 
 所有 app/package 通过 `extends/import` 复用，升级基建只改一处。
 
-### 6.2 `@monorepo/components`
+### 6.2 `@pixel-flow/components`
 
 - 共享 React 组件包
 - 当前内置示例组件：`BrandMark`
 
-### 6.3 `@monorepo/utils`
+### 6.3 `@pixel-flow/utils`
 
 - 共享工具函数与存储封装
 - 当前包含数学工具与 `localStore/sessionStore`
@@ -194,9 +194,9 @@ pnpm format
 ### 7.4 按应用运行
 
 ```bash
-pnpm --filter @monorepo/web dev
-pnpm --filter @monorepo/admin dev
-pnpm --filter @monorepo/server dev
+pnpm --filter @pixel-flow/web dev
+pnpm --filter @pixel-flow/admin dev
+pnpm --filter @pixel-flow/server dev
 ```
 
 ### 7.5 5 分钟上手（最短路径）
@@ -221,19 +221,19 @@ pnpm build
 终端 A（Web）：
 
 ```bash
-pnpm --filter @monorepo/web dev
+pnpm --filter @pixel-flow/web dev
 ```
 
 终端 B（Admin）：
 
 ```bash
-pnpm --filter @monorepo/admin dev
+pnpm --filter @pixel-flow/admin dev
 ```
 
 终端 C（Server）：
 
 ```bash
-pnpm --filter @monorepo/server dev
+pnpm --filter @pixel-flow/server dev
 ```
 
 #### Step 4）快速验收
@@ -272,16 +272,15 @@ pnpm commit
 
 ---
 
-## 9. 如何把它用作新项目基座
+## 9. 基于本仓库再开新项目
 
 建议流程：
 
-1. 克隆/模板化仓库。
-2. 修改组织与项目信息（`name`、README、LICENSE、远程地址）。
-3. 从 `apps/web` / `apps/admin` / `apps/server` 选择保留的应用。
-4. 在 `apps/server` 新增业务模块时，遵循：
+1. 复制仓库后修改根 `package.json` 的 `name`、各子包 `@pixel-flow/*` scope（若需独立品牌可整体替换 scope 字符串）、README、LICENSE、远程地址。
+2. 从 `apps/web` / `apps/admin` / `apps/server` 按需裁剪保留的应用。
+3. 在 `apps/server` 新增业务模块时，遵循：
    - `route -> controller -> service -> repository -> dto`
-5. 新增跨应用复用能力时优先沉淀到 `packages/components` 或 `packages/utils`。
+4. 新增跨应用复用能力时优先沉淀到 `packages/components` 或 `packages/utils`。
 
 ---
 

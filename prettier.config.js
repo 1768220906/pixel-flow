@@ -1,1 +1,1 @@
-export { default } from "@monorepo/config/prettier";
+export { default } from "@pixel-flow/config/prettier";
